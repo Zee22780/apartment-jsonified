@@ -1,0 +1,42 @@
+{"rooms": 
+  [
+    {
+      "name": "Living Room",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "windows": {
+        "count": 3,
+        "size": {
+          "height": "",
+          "width": ""
+        }
+      },
+      "furniture": {
+        "couch": {
+          "dimensions": {
+            "length": "",
+            "width": "",
+            "height": ""
+          }
+        },
+        "dining_table": {
+          "dimension": {
+            "length": "",
+            "width": "",
+            "height": ""
+          }
+        },
+        "coffee_table": {
+          "dimension": {
+            "length": "",
+            "width": "",
+            "height": ""
+          }
+        }
+      }
+    }
+  ]
+}
